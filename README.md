@@ -2,7 +2,7 @@
 
 Under The Casta Method, by Christianna Casta, Inc.
 
-One home for the whole system. Every part of Prompts Vault lives here, in its own folder, in order.
+Every part of Prompts Vault stands here, in its own folder, in order.
 
 ## Inside
 
