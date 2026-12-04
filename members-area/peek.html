@@ -17,10 +17,7 @@
   h1 { font-size:36px; color:var(--gold-soft); margin-top:10px; letter-spacing:2px; }
   .sub { text-align:center; color:var(--dim); margin-top:12px; font-size:15px; line-height:1.7; }
   .gate { max-width:420px; margin:34px auto 6px; text-align:center; }
-  .gate label { display:block; font-size:12px; letter-spacing:3px; color:var(--gold-soft); margin-bottom:12px; }
-  .gate input { width:100%; padding:13px; background:#0d0b08; border:1px solid rgba(201,162,39,.6); color:var(--ink); font-family:'Montserrat',sans-serif; font-size:16px; text-align:center; letter-spacing:2px; }
-  .gate button { margin-top:14px; width:100%; padding:13px; background:var(--gold); color:#0a0906; border:none; font-family:'Cinzel',serif; font-size:15px; letter-spacing:2px; cursor:pointer; }
-  .err { color:#e08a8a; font-size:13px; margin-top:12px; min-height:18px; }
+  .gate p { font-size:14px; line-height:1.7; color:var(--gold-soft); margin:0; }
   #inside { display:none; }
   h2 { font-size:21px; color:var(--gold-soft); margin:40px 0 18px; letter-spacing:2px; }
   .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
@@ -40,10 +37,7 @@
   The real prompt libraries are member content and stay locked.</div>
 
   <div class="gate" id="gate">
-    <label for="code">ENTER YOUR ACCESS CODE</label>
-    <input id="code" type="text" autocomplete="off" placeholder="ACCESS CODE">
-    <button onclick="unlock()">OPEN THE SAMPLE</button>
-    <div class="err" id="err"></div>
+    <p>Members: your door opens inside your members area.</p>
   </div>
 
   <div id="inside">
@@ -83,17 +77,5 @@ Sample text. The member library carries the full working version.</div>
 
   <div class="foot">PROMPTSVAULT.CO<br>SUPPORT@PROMPTSVAULT.CO<br>© CHRISTIANNA CASTA, INC.</div>
 </div></div>
-<script>
-  function unlock() {
-    var v = document.getElementById('code').value.trim().toUpperCase();
-    if (v === 'VAULT-888') {
-      document.getElementById('gate').style.display = 'none';
-      document.getElementById('inside').style.display = 'block';
-    } else {
-      document.getElementById('err').textContent = 'That code does not open the sample. Check the code and try again.';
-    }
-  }
-  document.getElementById('code').addEventListener('keydown', function(e){ if (e.key === 'Enter') unlock(); });
-</script>
 </body>
 </html>
